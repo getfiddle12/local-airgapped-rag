@@ -39,7 +39,7 @@ flowchart LR
 ### 1. Clone & Configure
 ```bash
 git clone [https://github.com/](https://github.com/)<your-username>/<your-public-repo>.git
-cd <your-public-repo>
+cd local-airgapped-rag
 cp .env.example .env
 ```
 
