@@ -1,0 +1,4 @@
+ollama
+pymupdf
+qdrant-client
+python-dotenv

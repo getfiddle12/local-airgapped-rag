@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets & local config
+.env
+
+# Private PDFs, catalogs, & vector storage
+books/
+data/*
+!data/.gitkeep
+qdrant_storage/
+catalog.json
+toc_index.json
+
+# OS & editor artifacts
+.DS_Store
+.vscode/
+.idea/
