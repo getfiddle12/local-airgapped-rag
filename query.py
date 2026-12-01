@@ -961,7 +961,7 @@ def _run_query(args: argparse.Namespace) -> dict[str, Any] | None:
 def main(argv: list[str] | None = None) -> int:
     argv = list(sys.argv[1:] if argv is None else argv)
     json_requested = "--json" in argv
-    parser = argparse.ArgumentParser(description="Ask the Librarian about your PDFs.")
+    parser = argparse.ArgumentParser(description="Query your local PDF collection.")
     parser.add_argument(
         "question",
         nargs="?",
